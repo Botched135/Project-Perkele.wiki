@@ -1,2 +1,5 @@
 We took our inspiration from Blizzards classic fast-paced RPG; Diablo 2.
-In Diablo, you assume the role as a hero of one of five different classes(seven with the expassion pack);Barbarian, Amazon, Paladin, Necromancer, Sorceror,(Assassin and Druid)
+In Diablo, you assume the role as one of five different classes(seven with the expassion pack);Barbarian, Amazon, Paladin, Necromancer, Sorceror,(Assassin and Druid). You battle the minions of hell, which becomes increasingly harder. The minions and bosses varies in their behavior, their damage and their method of attacking you. As you fight through the minions and bosses, you increase in level and learn new skills and spells. All monster in the game has the possibility of dropping loot which will make you even stronger, by change your stats and increas your skills. The essence of the game is to achieve higher level and better loot, to be able to progress even further.
+Diablo tilebased map and is viewed from an isometric view. The isometric view gives a 2D game the illusion of being a 3D game. 
+
+As we could not implement the everything about Diablo, we decided to focus on implementing loot, which have different attributes and two kinds of enemy. Although we would have liked to implement isometric view, it was deemed too low priority and too hard to implement. 
