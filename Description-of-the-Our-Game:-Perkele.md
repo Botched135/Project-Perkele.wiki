@@ -4,11 +4,11 @@ Welcome to our game Perkele! In Perkele you play as an unfornunate hero who had 
 ##What our game took and didn't take from the original
 ###What we implemented: Scaling Loot with different stats, scaling enemies, boss, equipment
 ###What we did not implement: 
-1 Classes 
-2 save game
-3 quests
-4 skills
-5 different areas
+1Classes 
+2save game
+3Quests
+4Skills
+5Different areas
 
 ##What we added:
 Enemies can pick up loot, you can destroy loot, wave format.
