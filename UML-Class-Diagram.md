@@ -1,1 +1,1 @@
-![Image of the UML Class Diagram](http://imgur.com/zVZBaSZ)
+http://imgur.com/zVZBaSZ
