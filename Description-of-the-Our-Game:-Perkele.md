@@ -16,7 +16,7 @@ Enemies damages you all depending on their level, their weapon and your armor. W
 
 ##How to play/controls
 
-Your movement is due to the form of the map, two dimensional. You control your characters movement with W(Up)  A(Left)   S(Down)    D(Right)
+Your movement is due to the form of the map, two dimensional. You control your characters movement with 'W'(Up)  'A'(Left)   'S'(Down)    'D'(Right)
 
 You have two kind of attacks, melee(displayed with a Sword) and ranged(displayed with a Bow). The attack is initialised by pressing the LEFT MOUSE BUTTON. You can swap between melee and ranged attack by pressing 'Q'.
 The ranged attack will fire a missle in the direction of the mouse position, which damage any enemy that it collides with. The melee attack will damage any target if they are within range and THE MOUSE HOVER over the target.
