@@ -3,22 +3,23 @@ Welcome to our game Perkele! In Perkele you play as an unfornunate hero who had 
 
 ##What our game took and didn't take from the original
 ###What we implemented: 
-* Scaling Loot with different stats 
-* Scaling enemies 
-* Boss 
-* Equipment
+* Scaling Loot with different stats: The loot that drops from enemies is based on the enemy level, which in turn makes the enemy stronger, and Random Number Generator(RNG). So the stronger the enemy, the stronger the loot. Due to the RNG, two weapons that drops from the same level enemy will be different, both for the better or worse. In addition, melee weapon has a chance of a speciel attributes called Life Steal, which gives you an amount of hp depending on its value. So while one weapon might deal more damage than another, the other might be better due to the Life Steal ability. 
+* Scaling enemies: As you progress through the waves of the enemies, they will become stronger, and thereby drop better loot. In Diablo, the further you get into the game, the harder enemies you will face and be rewarded with better loot. 
+* Boss: In Diablo each part of the story ends up with a showdown with a boss, which is an especially strong enemy with special abilities. In Perkele, a boss will spawn each 10th wave. He is bigger, faster, stronger and more durable than the other enemies, and he both got ranged and melee attack.
+* Equipment: One of the main components of Diablo is the loot/equipment system. With weapons you deal more damage and with armor you receive less damage, in order for you to survive later on in the game. Perkele has the same feeling, as you much equip yourself with better loot to be able to kill higher level enemies. 
 
 
 ###What we did not implement:  
-* Classes 
-* Save game
-* Quests
-* Skills 
-* Different areas
-* Inventory
+* Skills: We did not have time to implement additional abilties beside melee and ranged attacks. So there is no special attack to e.g. kill several enemies at once, and enemies won't have any special attack.
+* Save game: In Diablo, you save you characters stats, skills, equipment, loot and quest completed each time you exit the game. Since you can only have the items you have equiped and there is no skills or quest, the save game function was deemed to low a priority.
+* Quests: The progression in Perkele is continious waves of enemies that become increasingly more and stronger. The quest would require a story, which would take way too much time 
+* Classes: Since there is no skills and the only thing that can be altered is the weapon damage, armor and attack speed, there is no real use for player classes. More attributes and skills should be implemented before classes should be implemented
+* Inventory: We started out with trying to implement an inventory, so you could carry several weapons and choose which one you would equip, but due to the simplicity of the game, and absence of breaks(In Diablo there were towns to rest and have a break), the inventory was removed.
 
 ##What we added that was not in the original Game:
-Enemies can pick up loot, you can destroy loot, wave format.
+* Enemies can pick up loot: If an enemy touches a weapon or an armor that is better than their current damage/armor, they will pick it up an use it. This makes it possible for the enemies to change even after spawning, which makes them even more dangerous.
+* You can destroy loot: To coutneract the enemies picking up weapon, the player can destroy items that lies on the ground. However, while attacking loot you cannot attack enemies meanwhile, so you have to priorties if you want to destroy loot, and maybe get hit, to avoid letting the enemies become stronger.
+* Wave format: Rather than act, and areas in Diablo, where enemies spawn on fixed points. Perkele is in an arena where enemies will spawn randomly around the map. When you clear the map of enemies the next wave will spawn after 5 seconds, with more and stronger enemies.
 
 ##The Goal/Win condition
 The goal is to keep fighting through waves upon waves of enemies. Each 10th wave there will be a Boss(Perkele), that is an extremly strong enemy with special abilities. There is no limit waves, so you will be able to continue(getting better loot, killing more enemies) until you get killed.
