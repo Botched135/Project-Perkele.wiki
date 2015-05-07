@@ -5,16 +5,16 @@ Welcome to our game Perkele! In Perkele you play as an unfornunate hero who had 
 ###Yes: Scaling Loot with different stats, scaling enemies, boss, equipment
 ###No: Classes, save game, quests, skills, different areas
 
-what we added:
+##what we added:
 Enemies can pick up loot, you can destroy loot, wave format.
 
-The goal/win condition (ours is endless tho')
+##The goal/win condition (ours is endless tho')
 The goal is to keep fighting through waves upon waves of enemies. Each 10th wave there will be a Boss(Perkele), that is an extremly strong enemy with special abilities. There is no limit waves, so you will be able to continue(getting better loot, killing more enemies) until you get killed.
 
-The lose condition
+##The lose condition
 Enemies damages you all depending on their level, their weapon and your armor. When you health pool reaches zero, you will die and the game ends.
 
-How to play/controls
+##How to play/controls
 
 Your movement is due to the form of the map, two dimensional. You control your characters movement with W(Up)A(Left)S(Down)D(Right)
 .
@@ -30,10 +30,10 @@ Melee enemies will only pick up melee weapons and armor, while ranged enemies on
 
 To counter this effect, you have the possibility of destroying items when they are on the ground. By hover the mouse over items WITHOUT PRESSING LEFT-SHIFT, and pressing LEFT-MOUSEBUTTON, you attack the item. All items require two attacks before they are destroyed, no matter the level.
  
-Overview of Controls:
-Movement: WASD
-Attacking: LEFT-MOUSEBUTTON
-Swapping between melee and ranged attacks: Q
-View loot names: LEFT-SHIFT
-View loot details: LEFT-SHIFT+HOVER MOUSE OVER.
-Pick up Loot: LEFT_SHIFT+HOVER MOUSE OVER+LEFT MOUSE BUTTON
+###Overview of Controls:
+####Movement: WASD
+####Attacking: LEFT-MOUSEBUTTON
+####Swapping between melee and ranged attacks: Q
+####View loot names: LEFT-SHIFT
+####View loot details: LEFT-SHIFT+HOVER MOUSE OVER.
+####Pick up Loot: LEFT_SHIFT+HOVER MOUSE OVER+LEFT MOUSE BUTTON
