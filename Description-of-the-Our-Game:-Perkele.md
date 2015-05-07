@@ -1,18 +1,18 @@
-## Description of our game:
+# Description of our game:
 Welcome to our game Perkele! In Perkele you play as an unfornunate hero who had a run-in with the Finnish Devil, who took all your loot and left you (almost) naked with only a smelly stick. Now it is up to you to battle through the horde of dwarfs and elves(Perkele's allied), take their loot and take the fight to Perkele himself, to extract revenge for your missing loot!
 
 ##What our game took and didn't take from the original
 ###Yes: Scaling Loot with different stats, scaling enemies, boss, equipment
 ###No: Classes, save game, quests, skills, different areas
 
-##what we added:
+##What we added:
 Enemies can pick up loot, you can destroy loot, wave format.
 
-##The goal/win condition
+##The Goal/Win condition
 The goal is to keep fighting through waves upon waves of enemies. Each 10th wave there will be a Boss(Perkele), that is an extremly strong enemy with special abilities. There is no limit waves, so you will be able to continue(getting better loot, killing more enemies) until you get killed.
 
-##The lose condition
-Enemies damages you all depending on their level, their weapon and your armor. When you health pool reaches zero, you will die and the game ends.
+##The Lose Condition
+Enemies damages you all depending on their level, their weapon and your armor. When you health pool reaches zero, you will die and the game ends. At the end screen you will be informed at which you died.
 
 ##How to play/controls
 
