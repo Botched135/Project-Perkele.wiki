@@ -8,7 +8,7 @@ Welcome to our game Perkele! In Perkele you play as an unfornunate hero who had 
 ##what we added:
 Enemies can pick up loot, you can destroy loot, wave format.
 
-##The goal/win condition (ours is endless tho')
+##The goal/win condition
 The goal is to keep fighting through waves upon waves of enemies. Each 10th wave there will be a Boss(Perkele), that is an extremly strong enemy with special abilities. There is no limit waves, so you will be able to continue(getting better loot, killing more enemies) until you get killed.
 
 ##The lose condition
@@ -16,10 +16,10 @@ Enemies damages you all depending on their level, their weapon and your armor. W
 
 ##How to play/controls
 
-Your movement is due to the form of the map, two dimensional. You control your characters movement with W(Up)A(Left)S(Down)D(Right)
-.
-You have two kind of attacks, melee(displayed with a Sword) and ranged(displayed with a Bow). The attack is initialised by pressing the left mouse button. You can swap between melee and ranged attack by pressing 'Q'.
-The ranged attack will fire a missle in the direction of the mouse position, which damage any enemy that it collides with. The melee attack will damage any target if they are within range and the mouse hovers over them.
+Your movement is due to the form of the map, two dimensional. You control your characters movement with W(Up)  A(Left)   S(Down)    D(Right)
+
+You have two kind of attacks, melee(displayed with a Sword) and ranged(displayed with a Bow). The attack is initialised by pressing the LEFT MOUSE BUTTON. You can swap between melee and ranged attack by pressing 'Q'.
+The ranged attack will fire a missle in the direction of the mouse position, which damage any enemy that it collides with. The melee attack will damage any target if they are within range and THE MOUSE HOVER over the target.
 
 When enemies dies, there is a chance for them to drop an item(melee weapon, ranged weapon or armor). By holding LEFT-SHIFT down, you can see the level and the name of all items on the screen. When the mouse hover over items while LEFT-SHIFT is pressed down, details about the item(Damage, attack speed, armor etc.) will be displayed.
 
