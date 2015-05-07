@@ -7,6 +7,8 @@ Welcome to our game Perkele! In Perkele you play as an unfornunate hero who had 
 * Scaling enemies 
 * Boss 
 * Equipment
+
+
 ###What we did not implement:  
 * Classes 
 * Save game
