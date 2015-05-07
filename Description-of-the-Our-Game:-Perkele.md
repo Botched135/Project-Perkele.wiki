@@ -2,13 +2,18 @@
 Welcome to our game Perkele! In Perkele you play as an unfornunate hero who had a run-in with the Finnish Devil, who took all your loot and left you (almost) naked with only a smelly stick to defend yourself. Now it is up to you to battle through the horde of dwarfs and elves(Perkele's allied), take their loot and take the fight to Perkele himself, to extract revenge for your missing loot!
 
 ##What our game took and didn't take from the original
-###What we implemented: Scaling Loot with different stats, scaling enemies, boss, equipment
+###What we implemented: 
+* Scaling Loot with different stats 
+* Scaling enemies 
+* Boss 
+* Equipment
 ###What we did not implement:  
 * Classes 
 * Save game
 * Quests
 * Skills 
 * Different areas
+* Inventory
 
 ##What we added:
 Enemies can pick up loot, you can destroy loot, wave format.
