@@ -17,7 +17,7 @@ Welcome to our game Perkele! In Perkele you play as an unfornunate hero who had 
 * Different areas
 * Inventory
 
-##What we added:
+##What we added that was not in the original Game:
 Enemies can pick up loot, you can destroy loot, wave format.
 
 ##The Goal/Win condition
@@ -43,9 +43,14 @@ Melee enemies will only pick up melee weapons and armor, while ranged enemies on
 To counter this effect, you have the possibility of destroying items when they are on the ground. By hover the mouse over items WITHOUT PRESSING LEFT-SHIFT, and pressing LEFT-MOUSEBUTTON, you attack the item. All items require two attacks before they are destroyed, no matter the level.
  
 ###Overview of Controls:
-####Movement: WASD
-####Attacking: LEFT-MOUSEBUTTON
-####Swapping between melee and ranged attacks: Q
-####View loot names: LEFT-SHIFT
-####View loot details: LEFT-SHIFT+HOVER MOUSE OVER.
-####Pick up Loot: LEFT_SHIFT+HOVER MOUSE OVER+LEFT MOUSE BUTTON
+Movement: WASD
+
+Attacking: LEFT-MOUSEBUTTON
+
+Swapping between melee and ranged attacks: Q
+
+View loot names: LEFT-SHIFT
+
+View loot details: LEFT-SHIFT+HOVER MOUSE OVER.
+
+Pick up Loot: LEFT_SHIFT+HOVER MOUSE OVER+LEFT MOUSE BUTTON
